@@ -1,6 +1,6 @@
 # PII NER & Redaction con `pplx-decider-v1.3`
 
-[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/TU_USUARIO/pplx-decider-pii-ner/blob/main/notebooks/demo_colab.ipynb)
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/github/francastagna/pplx-decider-pii-ner/blob/main/notebooks/demo_colab.ipynb)
 [![License: Apache 2.0](https://img.shields.io/badge/License-Apache%202.0-blue.svg)](https://opensource.org/licenses/Apache-2.0)
 
 Pipeline modular en Python para extracción contextual de datos personales (**PII / NER**) y anonimización de texto utilizando los modelos open-source de decisión de Perplexity:
