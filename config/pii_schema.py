@@ -21,11 +21,11 @@ PII_SCHEMA = {
     "contacto": {
         "type": "locate",
         "instructions": (
-            "Diones de correo electrónico, números de teléfono celular o fijo, "
+            "Direcciones de correo electrónico, números de teléfono celular o fijo, "
             "y direcciones postales particulares. Ignorar alias bancarios o de billeteras virtuales."
         ),
     },
-    "datos_finanros": {
+    "datos_financieros": {
         "type": "locate",
         "instructions": (
             "Números de tarjeta de crédito o débito, CBU, CVU, números de cuenta bancaria "
