@@ -53,7 +53,7 @@ class PIIDetector:
 
         t0 = time.perf_counter()
         self.decider = Decider.from_pretrained(
-            checkpoint_path, device=device, torch_dtype=dtype
+            checkpoint_path, device=device
         )
         elapsed = time.perf_counter() - t0
         print(f"[{self.model_alias}] Modelo cargado en {device} ({dtype}) en {elapsed:.2f}s.")
